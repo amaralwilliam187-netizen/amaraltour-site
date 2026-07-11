@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CinePulse: notícias, curiosidades, comunidade e história do cinema em um portal interativo." />
+  <title>CinePulse — Cinema, cultura pop e comunidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="CinePulse início"><span class="brand-icon">🎬</span>CinePulse</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#noticias">Notícias</a>
+        <a href="#interagir">Comunidade</a>
+        <a href="#historia">História</a>
+        <a href="#seguranca">Segurança</a>
+        <a class="nav-cta" href="#conta">Criar conta</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Portal vivo de cinema e cultura pop</p>
+        <h1>Notícias, trailers, curiosidades e comunidade para quem respira cinema.</h1>
+        <p class="hero-text">Um conceito de plataforma que combina atualização automática por fontes confiáveis, perfis de usuário, interações sociais e uma experiência visual inspirada em salas clássicas, streaming moderno e cultura pop.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#noticias">Ver notícias</a>
+          <a class="button secondary" href="#conta">Começar agora</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Resumo em destaque">
+        <span class="live-dot"></span>
+        <p>Atualização automática planejada</p>
+        <strong>RSS/APIs + curadoria + cache</strong>
+        <small>Novas manchetes podem ser buscadas por agendamentos seguros no servidor.</small>
+      </aside>
+    </section>
+
+    <section class="section" id="noticias">
+      <div class="section-heading">
+        <p class="eyebrow">Em cartaz agora</p>
+        <h2>Notícias que se atualizam sozinhas</h2>
+        <p>Cards preparados para receber conteúdo de APIs/RSS de cinema, estúdios e festivais. Nesta prévia, o botão simula uma nova rodada de atualização.</p>
+      </div>
+      <div class="toolbar">
+        <span id="last-update">Última atualização: agora</span>
+        <button class="button small" id="refresh-news">Atualizar manchetes</button>
+      </div>
+      <div class="news-grid" id="news-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section pop-section">
+      <div class="section-heading">
+        <p class="eyebrow">Cultura pop</p>
+        <h2>Universos, bastidores e curiosidades</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span>🦸</span><h3>Heróis e sagas</h3><p>Guias sobre franquias, multiversos, adaptações de quadrinhos e fenômenos de bilheteria.</p></article>
+        <article class="feature-card"><span>🧪</span><h3>Efeitos especiais</h3><p>Do stop motion ao CGI avançado: bastidores de tecnologia, maquiagem e captura de movimento.</p></article>
+        <article class="feature-card"><span>🏆</span><h3>Festivais e prêmios</h3><p>Oscar, Cannes, Veneza, Sundance e a trajetória dos filmes até as grandes premiações.</p></article>
+        <article class="feature-card"><span>🍿</span><h3>Listas e rankings</h3><p>Top estreias, filmes cult, clássicos indispensáveis e recomendações por gênero.</p></article>
+      </div>
+    </section>
+
+    <section class="section split" id="interagir">
+      <div>
+        <p class="eyebrow">Comunidade cinéfila</p>
+        <h2>Interação para transformar espectadores em participantes</h2>
+        <ul class="check-list">
+          <li>Comentários, curtidas e avaliações por estrelas.</li>
+          <li>Fóruns por gênero, diretor, franquia ou festival.</li>
+          <li>Listas personalizadas, favoritos e diário de filmes assistidos.</li>
+          <li>Perfis com seguidores, badges e notificações moderadas.</li>
+        </ul>
+      </div>
+      <div class="comment-panel">
+        <h3>Discussão em destaque</h3>
+        <div id="comments"></div>
+        <form id="comment-form">
+          <label for="comment-input">Compartilhe uma opinião</label>
+          <textarea id="comment-input" maxlength="180" placeholder="Qual filme mudou sua forma de ver cinema?"></textarea>
+          <button class="button primary" type="submit">Publicar</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="conta">
+      <div class="account-card">
+        <div>
+          <p class="eyebrow">Área de acesso</p>
+          <h2>Crie uma conta para navegar e interagir</h2>
+          <p>Protótipo visual de cadastro. Em produção, o envio deve usar autenticação com e-mail verificado, senhas criptografadas, 2FA e proteção contra abuso.</p>
+        </div>
+        <form class="signup-form" id="signup-form">
+          <label>Nome<input type="text" name="name" placeholder="Seu nome cinéfilo" required /></label>
+          <label>E-mail<input type="email" name="email" placeholder="voce@email.com" required /></label>
+          <label>Senha<input type="password" name="password" minlength="10" placeholder="Mínimo 10 caracteres" required /></label>
+          <button class="button primary" type="submit">Criar conta segura</button>
+          <p class="form-note" id="signup-note">Use uma senha forte e única.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="historia">
+      <div class="section-heading">
+        <p class="eyebrow">1895 → hoje</p>
+        <h2>Do cinema antigo ao cinema atual</h2>
+      </div>
+      <div class="timeline">
+        <article><time>1895</time><h3>Primeiras exibições</h3><p>Salas pequenas, imagens em preto e branco e a magia de ver movimento projetado.</p></article>
+        <article><time>1927</time><h3>Som sincronizado</h3><p>Os “talkies” mudaram atuação, roteiro, música e a relação do público com os filmes.</p></article>
+        <article><time>1930–1960</time><h3>Era dos grandes estúdios</h3><p>Disney, Warner, Paramount, Universal e MGM consolidaram estrelas, gêneros e produção industrial.</p></article>
+        <article><time>1970–1990</time><h3>Blockbusters</h3><p>Marketing global, franquias, efeitos práticos e salas lotadas redefiniram o lançamento comercial.</p></article>
+        <article><time>2000–hoje</time><h3>Digital e streaming</h3><p>CGI, câmeras digitais, plataformas on-demand e fandoms online aceleraram a cultura pop.</p></article>
+      </div>
+    </section>
+
+    <section class="section studio-section">
+      <div class="section-heading">
+        <p class="eyebrow">Indústria</p>
+        <h2>Evolução das empresas do cinema</h2>
+        <p>Espaço para acompanhar fusões, tecnologias, catálogos, estratégias de streaming, parques, games e novas formas de distribuição.</p>
+      </div>
+      <div class="studio-grid">
+        <article><h3>Disney & Pixar</h3><p>Animação tradicional, computação gráfica e franquias globais conectadas a parques e streaming.</p></article>
+        <article><h3>Warner Bros.</h3><p>Clássicos, super-heróis, mundos fantásticos e décadas de produção para cinema e TV.</p></article>
+        <article><h3>Universal</h3><p>Monstros clássicos, blockbusters modernos e forte presença em parques temáticos.</p></article>
+        <article><h3>Paramount & Sony</h3><p>Bibliotecas históricas, franquias populares e adaptação à distribuição digital.</p></article>
+      </div>
+    </section>
+
+    <section class="section security-section" id="seguranca">
+      <div class="security-card">
+        <p class="eyebrow">Segurança realista</p>
+        <h2>Alta proteção, sem prometer o impossível</h2>
+        <p>Nenhum site conectado à internet é “impossível de invadir”. A meta correta é reduzir riscos com camadas de segurança, testes constantes e resposta rápida.</p>
+        <div class="security-grid">
+          <span>HTTPS obrigatório</span><span>Hash de senhas com Argon2/bcrypt</span><span>2FA</span><span>CSRF/XSS/SQLi mitigados</span><span>Rate limit</span><span>Backups e logs</span><span>Moderação</span><span>Monitoramento 24/7</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🎞️ CinePulse — conceito de portal para notícias, história e comunidade cinematográfica.</p>
+    <a href="#inicio">Voltar ao topo</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
